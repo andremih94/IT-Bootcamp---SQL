@@ -5,5 +5,5 @@ Ime i prezime kreatora: Andreja MIhailović
 ## Opis projekta: 
 
 - Statistika klubova kroz SQL upite,
-- Izveštaj o jednom klubu, analiza igre i zanimljivosti sa njegovih nastupa u sezoni,
+- Izveštaj o sezoni, analiza igre i zanimljivosti sa nastupa klubova u sezoni,
 - Analiza lige, uporedjivanje sa pređašnim utakmicama, itd.
