@@ -40,7 +40,7 @@
     SELECT r.referee_id, r.referee_name, 
            COUNT(DISTINCT m.match_id) AS br_utakmica,
            COUNT(me.match_id) AS ukupno_kartona,
-           COUNT(m.match_id) / COUNT(DISTINCT m.match_id) AS kartoni_po_utakmici
+           COUNT(me.match_id) / COUNT(DISTINCT m.match_id) AS kartoni_po_utakmici
     FROM referees AS r
     JOIN matches AS m ON r.referee_id = m.referee_id
     LEFT JOIN match_events AS me ON m.match_id = me.match_id AND me.event_type IN('yellow_card','second_yellow', 'red_card')

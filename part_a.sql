@@ -59,11 +59,12 @@ LIMIT 1; -- Harbourside Park od Northport United-a sa kapacitetom od 52000 gleda
 -- 9. Који судија је у сезони 2024/25 имао највећи удео утакмица у којима је досуђен бар један пенал, дат или промашен?
     SELECT r.referee_id, 
            r.referee_name, 
-           SUM(CASE WHEN m.home_team_id = me.team_id OR m.away_team_id = me.team_id AND me.event_type IN('penalty_miss', 'penalty_goal') THEN 1 ELSE 0 END) AS broj_penala,
-           SUM(CASE WHEN m.home_team_id = me.team_id OR m.away_team_id = me.team_id AND me.event_type IN('penalty_miss', 'penalty_goal') THEN 1 ELSE 0 END) / COUNT(DISTINCT me.match_id) AS udeo
+           COUNT(DISTINCT m.match_id) AS broj_utakmica, 
+           COUNT(DISTINCT CASE WHEN me.event_type IN('penalty_miss', 'penalty_goal') THEN m.match_id END) AS utalmice_sa_penalom,
+           COUNT(DISTINCT CASE WHEN me.event_type IN('penalty_miss', 'penalty_goal') THEN m.match_id END) / COUNT(DISTINCT m.match_id) AS udeo
     FROM referees AS r
     JOIN matches AS m ON r.referee_id = m.referee_id
-    JOIN match_events AS me ON me.match_id = m.match_id
+    LEFT JOIN match_events AS me ON me.match_id = m.match_id
     WHERE season = '2024/25'
     GROUP BY r.referee_id, r.referee_name
     ORDER BY udeo DESC
