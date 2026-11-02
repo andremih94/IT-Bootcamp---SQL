@@ -7,7 +7,7 @@
 - **Udeo pobeda domacina:** 41.32 %
 - **Udeo pobeda gostiju:** 33.68 %
 - **Udeo neresenih utakmica:** 25 %
-- **_Avgust 2024_** - mesec sa najacim prosekom golova: **3.54 po mecu**
+- **_Avgust 2024_** - mesec sa najjačim prosekom golova: **3.54 po mecu**
 ### Odlicna posecenost, svi timovi umaju vrhunsku publiku
 - **_Popunjenost od 81% do 91% kapaciteta stadiona timova u ligi_**
 - **_Dosta kartona na mecevima, ozbiljan i ostar fudbal se igra, broj kartona: od 3 do 4 kartona po mecu u zavisnosti od sudije_**
